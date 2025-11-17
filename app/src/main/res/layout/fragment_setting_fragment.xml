@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".setting_fragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="User Settings"
+        android:textSize="35dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="18dp"
+        android:layout_marginTop="18dp"
+        android:textColor="@color/black">
+    </TextView>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:id="@+id/ename"
+            android:layout_marginBottom="15dp"
+            android:padding="12dp"
+            android:inputType="textPersonName"
+            android:background="@android:drawable/edit_text">
+        </EditText>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="E-mail"
+            android:id="@+id/email"
+            android:layout_marginBottom="15dp"
+            android:padding="12dp"
+            android:inputType="textEmailAddress"
+            android:background="@android:drawable/edit_text">
+        </EditText>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:id="@+id/epassword"
+            android:layout_marginBottom="15dp"
+            android:padding="12dp"
+            android:inputType="textPassword"
+            android:background="@android:drawable/edit_text">
+        </EditText>
+
+        <Switch
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enable Notifications"
+            android:textSize="20dp"
+            android:layout_marginBottom="15dp"
+            android:id="@+id/swNotification">
+        </Switch>
+
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/saveSettings"
+            app:cornerRadius="0dp"
+            android:text="Save Information"
+            android:backgroundTint="#009688"
+            android:layout_marginBottom="15dp">
+        </com.google.android.material.button.MaterialButton>
+
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/resetSettings"
+            app:cornerRadius="0dp"
+            android:text="Reset Information"
+            android:backgroundTint="#009688"
+            android:layout_marginBottom="15dp">
+        </com.google.android.material.button.MaterialButton>
+
+
+
+    </LinearLayout>
+
+
+</FrameLayout>
